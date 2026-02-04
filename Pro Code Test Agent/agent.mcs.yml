@@ -1,0 +1,4 @@
+# Name: Pro Code Test Agent
+# This is copilot studio demo to test its features using code
+kind: GptComponentMetadata
+displayName: Pro Code Test Agent
